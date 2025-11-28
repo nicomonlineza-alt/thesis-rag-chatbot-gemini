@@ -23,7 +23,7 @@ answer:
 
 prompt = PromptTemplate.from_template(template)
 
-llm = ChatGoogleGenerativeAI(model="gemini-pro", google_api_key=os.environ["GOOGLE_API_KEY"])
+llm = ChatGoogleGenerativeAI(model="gemini-pro", google_api_key=os.environ[AIzaSyB30lchtF6isLHMgigEN5YNW09kGmQx7JI])
 
 combine_docs_chain = create_stuff_documents_chain(llm, prompt)
 retrieval_chain = create_retrieval_chain(retriever, combine_docs_chain)
